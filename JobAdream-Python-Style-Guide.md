@@ -1,11 +1,10 @@
-# JobAdream Python Style Guide
 참조 : ([Google Python Style Guide](https://yosseulsin-job.github.io/Google-Python-Style-Guide-kor/), PEP8)
 
-## **1. Extension Used**
+# 1. Extension Used
 
 - **Formatter** : Black Formatter
 
-### 2. 네이밍 가이드라인
+# 2. 네이밍 가이드라인
 
 | 타입 | 네이밍 | Example |
 | --- | --- | --- |
@@ -19,13 +18,13 @@
 | 메서드 | snake_case | lower_with_under() |
 | 함수/메서드 매개변수 | snake_case | lower_with_under |
 
-### 3. 피해야 하는 이름
+# 3. 피해야 하는 이름
 
 - 아래와 같은 특별한 경우를 제외한 단일 글자는 피한다.
     - counters이나 iterators에서 사용할 때 (예. `i`, `j`, `k`, `v` 등)
     - `try/except`문에서 예외 식별자로 `e`를 사용할 때
 
-### 4. 문자열 포매팅
+# 4. 문자열 포매팅
 
 - 문자열 포매팅(format)을 할 때 f-string 포매팅을 사용한다.
 - 이유 
@@ -38,7 +37,7 @@ print(f"Project : {name}")
 # 출력 : "Project : jobAdream"
 ```
 
-### 5. 매개변수 및 반환값 타입 어노테이션
+# 5. 매개변수 및 반환값 타입 어노테이션
 
 > 상세설명 참조 : https://yosseulsin-job.github.io/Google-Python-Style-Guide-kor/#s3.19
 > 
